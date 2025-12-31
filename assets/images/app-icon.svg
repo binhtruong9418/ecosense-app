@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024" fill="none">
+  <!-- Background with rounded corners for iOS -->
+  <rect width="1024" height="1024" rx="180" fill="#10b981"/>
+
+  <!-- Centered leaf icon with proper padding -->
+  <g transform="translate(312, 312)">
+    <!-- Leaf icon scaled to 400x400 with good padding (leaves ~300px margin on each side) -->
+    <path d="M220 400A140 140 0 0 1 196 122C310 100 340 89.6 380 40c20 40 40 83.6 40 160 0 110-95.6 200-200 200Z"
+          fill="white"
+          stroke="white"
+          stroke-width="4"
+          stroke-linecap="round"
+          stroke-linejoin="round"/>
+    <path d="M40 420c0-60 37-107.2 101.6-120C190 260.4 240 220 260 200"
+          fill="none"
+          stroke="white"
+          stroke-width="4"
+          stroke-linecap="round"
+          stroke-linejoin="round"/>
+  </g>
+</svg>

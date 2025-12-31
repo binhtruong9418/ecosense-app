@@ -1,50 +1,99 @@
-# Welcome to your Expo app 👋
+# Ecosense Mobile App
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+A WebView-based mobile application that wraps the Ecosense web platform into a native Android/iOS app.
 
-## Get started
+## Overview
 
-1. Install dependencies
+This app uses React Native WebView to display the Ecosense website (https://ecosense.ducbinh203.tech) in a native mobile application shell.
 
-   ```bash
-   npm install
-   ```
+## Features
 
-2. Start the app
+- Full-screen WebView displaying Ecosense web platform
+- Native splash screen with Ecosense branding
+- Optimized for Android and iOS
+- Safe area handling for notch and status bar
+- Loading indicator during page load
 
-   ```bash
-   npx expo start
-   ```
+## Development
 
-In the output, you'll find options to open the app in a
-
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
-
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
-
-## Get a fresh project
-
-When you're ready, run:
+### Install dependencies
 
 ```bash
-npm run reset-project
+npm install
 ```
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+### Start development server
 
-## Learn more
+```bash
+npm start
+```
 
-To learn more about developing your project with Expo, look at the following resources:
+### Run on Android
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+```bash
+npm run android
+```
 
-## Join the community
+### Run on iOS
 
-Join our community of developers creating universal apps.
+```bash
+npm run ios
+```
 
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+## Building APK
+
+### Using EAS Build (Recommended)
+
+```bash
+# Install EAS CLI
+npm install -g eas-cli
+
+# Login to Expo
+eas login
+
+# Build APK for preview/testing
+eas build --platform android --profile preview
+
+# Build APK for production
+eas build --platform android --profile production
+```
+
+### Local Build
+
+```bash
+# Build locally (requires Android Studio)
+eas build --platform android --profile preview --local
+```
+
+## App Configuration
+
+- **App Name**: Ecosense
+- **Package ID**: com.ducbinh203.ecosense
+- **Website**: https://ecosense.ducbinh203.tech
+- **Version**: 1.0.0
+
+## Project Structure
+
+```
+ecosense-app/
+├── app/                    # App screens and routing
+│   ├── (tabs)/
+│   │   ├── index.tsx      # Main WebView screen
+│   │   └── _layout.tsx    # Tab layout
+│   └── _layout.tsx        # Root layout
+├── assets/
+│   └── images/            # App icons and splash screens
+├── components/            # Reusable components
+├── app.json              # Expo configuration
+└── eas.json              # EAS Build configuration
+```
+
+## Assets
+
+- **App Icon**: Green leaf icon on emerald background (#10b981)
+- **Splash Screen**: Full-screen green background with centered logo
+- **Adaptive Icon**: Android Material Design adaptive icon
+
+## License
+
+Private

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1284" height="2778" viewBox="0 0 1284 2778" fill="none">
+  <!-- Background -->
+  <rect width="1284" height="2778" fill="#10b981"/>
+
+  <!-- Centered logo with appropriate size -->
+  <g transform="translate(542, 1189)">
+    <!-- Leaf icon with reasonable size (100x100) -->
+    <path d="M55 100A35 35 0 0 1 49 30.5C77.5 25 85 22.4 95 10c5 10 10 20.9 10 40 0 27.5-23.9 50-50 50Z" fill="white" stroke="white" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M10 105c0-15 9.25-26.8 25.4-30C47.5 65.1 60 55 65 50" fill="none" stroke="white" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <!-- App name -->
+  <text x="642" y="1380" font-family="system-ui, -apple-system, sans-serif" font-size="64" font-weight="600" fill="white" text-anchor="middle">Ecosense</text>
+</svg>

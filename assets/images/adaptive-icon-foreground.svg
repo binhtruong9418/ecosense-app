@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024" fill="none">
+  <!-- Transparent background -->
+  <rect width="1024" height="1024" fill="transparent"/>
+
+  <!-- Centered leaf icon with safe area for adaptive icon (centered 432x432) -->
+  <g transform="translate(296, 296)">
+    <!-- Leaf icon scaled to fit adaptive icon safe zone -->
+    <path d="M242 440A154 154 0 0 1 215.6 134.2C341 110 374 98.56 418 44c22 44 44 91.96 44 176 0 121-105.16 220-220 220Z"
+          fill="white"
+          stroke="white"
+          stroke-width="4"
+          stroke-linecap="round"
+          stroke-linejoin="round"/>
+    <path d="M44 462c0-66 40.7-117.92 111.76-132C209 286.44 264 242 286 220"
+          fill="none"
+          stroke="white"
+          stroke-width="4"
+          stroke-linecap="round"
+          stroke-linejoin="round"/>
+  </g>
+</svg>
