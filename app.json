@@ -5,19 +5,20 @@
     "owner": "binhtruong9418",
     "version": "1.0.0",
     "orientation": "portrait",
-    "icon": "./assets/images/icon.png",
+    "icon": "./assets/images/android/play_store_512.png",
     "scheme": "ecosenseapp",
     "userInterfaceStyle": "light",
     "newArchEnabled": true,
     "splash": {
-      "image": "./assets/images/splash.png",
-      "resizeMode": "cover",
+      "image": "./assets/images/android/play_store_512.png",
+      "resizeMode": "contain",
       "backgroundColor": "#10b981"
     },
     "assetBundlePatterns": [
       "assets/**/*"
     ],
     "ios": {
+      "icon": "./assets/images/ios/AppIcon~ios-marketing.png",
       "supportsTablet": true,
       "bundleIdentifier": "com.ducbinh203.ecosense",
       "infoPlist": {
@@ -26,8 +27,9 @@
       }
     },
     "android": {
+      "icon": "./assets/images/android/play_store_512.png",
       "adaptiveIcon": {
-        "foregroundImage": "./assets/images/adaptive-icon.png",
+        "foregroundImage": "./assets/images/android/res/mipmap-xxxhdpi/ic_launcher_foreground.png",
         "backgroundColor": "#10b981"
       },
       "package": "com.ducbinh203.ecosense",
@@ -42,7 +44,7 @@
     },
     "web": {
       "output": "static",
-      "favicon": "./assets/images/favicon.png",
+      "favicon": "./assets/images/web/favicon.ico",
       "bundler": "metro"
     },
     "plugins": [
@@ -50,8 +52,8 @@
       [
         "expo-splash-screen",
         {
-          "image": "./assets/images/splash.png",
-          "resizeMode": "cover",
+          "image": "./assets/images/android/play_store_512.png",
+          "resizeMode": "contain",
           "backgroundColor": "#10b981"
         }
       ]
